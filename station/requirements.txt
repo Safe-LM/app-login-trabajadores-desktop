@@ -15,7 +15,7 @@ Pillow==10.1.0
 
 # Base local
 sqlalchemy==2.0.23
-bcrypt==4.1.1
+bcrypt==5.1.0
 
 # Cloud (Supabase)
 requests>=2.31.0
